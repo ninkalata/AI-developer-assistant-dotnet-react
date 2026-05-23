@@ -1,0 +1,22 @@
+# visual studio code
+.vs/
+bin/
+obj/
+
+# react
+node_modules/
+dist/
+
+# logs
+ *.log
+
+# user specific files
+*.suo
+*.user
+
+# environment files
+.env
+
+# AI models
+models/
+.gguf
